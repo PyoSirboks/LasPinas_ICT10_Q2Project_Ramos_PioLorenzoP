@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.6.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.6.1/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>NUS Grade Calculator</title>
+    <style>
+        label {background-color: darkblue; padding: 5px}
+        body {background-color: rgba(255, 165, 0, 0.15);}
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-dark bg-primary px-3">
+  <a class="navbar-brand fw-bold" href="index.html">NUS</a>
+  <ul class="navbar-nav ms-auto flex-row">
+    <li class="nav-item mx-3"><a class="nav-link" href="index.html">Home</a></li>
+    <li class="nav-item mx-3"><a class="nav-link" href="gwa.html">GWA Calculator</a></li>
+    <li class="nav-item mx-3"><a class="nav-link" href="club.html">Clubs</a></li>
+  </ul>
+</nav>
+    <br>
+    <div class="container" style="border: 5px solid orange; border-radius: 15px;">
+        <br><br>
+        <h1 class="text-center">Student Grade Calculator</h1>
+        <br><br>
+        <div class="row g-3 px-4">
+
+        <div class="col-md-6 text-start">
+            <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">First Name</label>
+            <input id="fname" type="text" class="form-control">
+        </div>
+
+        <div class="col-md-6 text-start">
+            <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">Last Name</label>
+            <input id="lname" type="text" class="form-control">
+        </div>
+
+        <div class="col-12">
+            <h3 class="text-black mt-3">Enter Your Grades:</h3>
+        </div>
+
+         <div class="col-md-6 text-start">
+               <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">Science</label>
+               <input id="sci" type="number" class="form-control" placeholder="Grade">
+            </div>
+
+        <div class="col-md-6 text-start">
+            <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">Math</label>
+            <input id="math" type="number" class="form-control" placeholder="Grade">
+        </div>
+
+  <div class="col-md-6 text-start">
+    <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">English</label>
+    <input id="eng" type="number" class="form-control" placeholder="Grade">
+  </div>
+
+  <div class="col-md-6 text-start">
+    <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">Filipino</label>
+    <input id="fil" type="number" class="form-control" placeholder="Grade">
+  </div>
+
+  <div class="col-md-6 text-start">
+    <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">ICT</label>
+    <input id="ict" type="number" class="form-control" placeholder="Grade">
+  </div>
+
+  <div class="col-md-6 text-start">
+    <label class="form-label text-white px-2 py-1 rounded" style="background-color: darkblue;">PE</label>
+    <input id="pe" type="number" class="form-control" placeholder="Grade">
+    <br><br>
+  </div>
+
+</div>
+<button py-click="calculate" style="background-color: darkblue; color: white; border-radius: 7px;">Calculate GWA</button>
+<br><br> <p id="output" class="text-black"></p><br>
+</div>
+
+    <script type="py" src="main2.py"></script>
+</body>
+</html>
